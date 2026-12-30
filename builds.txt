@@ -1,0 +1,16 @@
+ˆÈ‰º‚Ìjar‚ğ“üè‚µ‚Äbuilds‚ÉŠi”[‚µ‚Ä‚­‚¾‚³‚¢B
+
+emfjson-jackson-2.2.0.jar
+org.eclipse.emf.common_2.29.0.v20230810-0713.jar
+org.eclipse.emf.ecore.xmi_2.35.0.v20230801-1141.jar
+org.eclipse.emf.ecore_2.35.0.v20230829-0934.jar
+org.eclipse.m2m.qvt.oml_3.10.8.v20231126-0839.jar
+org.eclipse.papyrus.marte.static.profile_1.2.0.201703081153.jar
+org.eclipse.papyrus.sysml16_2.0.0.202301060915.jar
+org.eclipse.rmf.reqif10.serialization_0.11.0.201412021502.jar
+org.eclipse.rmf.reqif10.xhtml_0.11.0.201412021502.jar
+org.eclipse.rmf.reqif10_0.11.0.201412021502.jar
+org.eclipse.uml2.common_2.5.0.v20221116-1811.jar
+org.eclipse.uml2.uml.profile.standard_1.5.0.v20221116-1811.jar
+org.eclipse.uml2.uml.resources_5.5.0.v20221116-1811.jar
+org.eclipse.uml2.uml_5.5.0.v20221116-1811.jar

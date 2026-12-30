@@ -1,0 +1,13 @@
+#!/bin/bash
+# ソースファイルをコンパイル
+CP=$(for jar in $(ls builds);do if [[ ! -d builds/$jar ]]; then echo ./builds/$jar; fi; done | paste -s -d ':')
+javac -cp $CP QVToCLI.java
+
+# クラスファイルをアーカイブ
+echo "Main-Class: QVToCLI" > QVToCLI.MF
+echo "Class-Path: " >> QVToCLI.MF
+for jar in $(ls plugins); do if [[ ! -d plugins/$jar ]]; then echo " plugins/$jar "; fi; done >> QVToCLI.MF
+jar cfm qvtocli.jar QVToCLI.MF QVToCLI.class
+
+# 不要なファイルを削除
+rm QVToCLI.class QVToCLI.MF
