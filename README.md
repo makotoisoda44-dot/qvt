@@ -4,15 +4,20 @@
 - QVTの処理系の一つEclipse QVToをGUIではなくコマンドラインで実行できます。
 ## ビルド手順
 - 必要なjarファイルを入手・格納します。
-  - qvtcli/builds.txtにあるjarファイルを入手してqvtcli/buildsに格納します。
-  - qvtcli/plugins.txtにあるjarファイルを入手してqvtcli/pluginsに格納します。なお、builds.txtにあるjarファイルはすべてplugins.txtに含まれています。
-  - 大半のjarファイルはEclipse Modeling Toolsに同梱されています。
-  - Papyrus SysML1.6はEclipse Marketplaceから入手できます。
-  - Papyrus MarteはInstall New Softwareで```https://archive.eclipse.org/modeling/mdt/papyrus/updates/releases/neon```から入手できます。
-  - OMG ReqIFはInstall New Softwareで```http://download.eclipse.org/rmf/updates/releases```から入手できます。
-- Papyrus SysML1.6とPapyrus Marteのjarファイルをqvtcli/pluginsに展開します。
+  - ```qvtcli/builds.txt```にあるjarファイルを入手して```qvtcli/builds```に格納します。
+  - ```qvtcli/plugins.txt```にあるjarファイルを入手して```qvtcli/plugins```に格納します。なお、builds.txtにあるjarファイルはすべてplugins.txtに含まれています。
+- 大半のjarファイルは[Eclipse Modeling Tools](https://www.eclipse.org/downloads/packages/release/2026-12/r/eclipse-modeling-tools)に同梱されています。
+  - [Papyrus](https://eclipse.dev/papyrus/index.html) [SysML1.6](https://www.omg.org/spec/SysML/1.6)はEclipse Marketplaceから入手できます。
+  - [Papyrus](https://eclipse.dev/papyrus/index.html) [MARTE](https://www.omg.org/spec/MARTE)はInstall New Softwareで```https://archive.eclipse.org/modeling/mdt/papyrus/updates/releases/neon```から入手できます。
+  - [OMG ReqIF](https://www.omg.org/spec/ReqIF)はInstall New Softwareで```http://download.eclipse.org/rmf/updates/releases```から入手できます。
+  - Papyrus SysML1.6とPapyrus MARTEのjarファイルは、格納するだけでなくqvtcli/pluginsに展開します。
 - 以下のようにすると```qvtocli.jar```が生成されます。
 ```
 cd qvtcli
 ./build
+```
+## 使い方
+- 入力ファイル(複数可)、変換コード、出力ファイル(複数可)、Papyrus SysMLフォルダ、Papyrus MARTEフォルダを指定して実行してください。
+```
+java -jar qvtocli.jar /project/a1.uml,/project/a2.uml /project/b.qvto /project/c1.xml,/project/c2.xml /eclipse/dropins/papyrus.sysml /eclipse/dropins/papyrus.marte
 ```
