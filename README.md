@@ -7,9 +7,9 @@
   - ```qvtcli/builds.txt```にあるjarファイルを入手して```qvtcli/builds```に格納します。
   - ```qvtcli/plugins.txt```にあるjarファイルを入手して```qvtcli/plugins```に格納します。なお、builds.txtにあるjarファイルはすべてplugins.txtに含まれています。
 - 大半のjarファイルは[Eclipse Modeling Tools](https://www.eclipse.org/downloads/packages/release/2026-12/r/eclipse-modeling-tools)に同梱されています。
-  - [Papyrus](https://eclipse.dev/papyrus/index.html) [SysML1.6](https://www.omg.org/spec/SysML/1.6)はEclipse Marketplaceから入手できます。
-  - Papyrus [MARTE](https://www.omg.org/spec/MARTE)はInstall New Softwareで```https://archive.eclipse.org/modeling/mdt/papyrus/updates/releases/neon```から入手できます。
-  - OMG標準[ReqIF](https://www.omg.org/spec/ReqIF)はInstall New Softwareで```http://download.eclipse.org/rmf/updates/releases```から入手できます。
+  - [Papyrus](https://eclipse.dev/papyrus/index.html) [SysML1.6(Systems Modeling Language)](https://www.omg.org/spec/SysML/1.6)はEclipse Marketplaceから入手できます。
+  - Papyrus [MARTE(Modeling and Analysis of Real-Time Embedded systems)](https://www.omg.org/spec/MARTE)はInstall New Softwareで```https://archive.eclipse.org/modeling/mdt/papyrus/updates/releases/neon```から入手できます。
+  - OMG標準[ReqIF(Requirements Interchange Format)](https://www.omg.org/spec/ReqIF)はInstall New Softwareで```http://download.eclipse.org/rmf/updates/releases```から入手できます。
   - Papyrus SysML1.6とPapyrus MARTEのjarファイルは、格納するだけでなく```qvtcli/plugins```に展開します。
 - 以下のようにすると```qvtocli.jar```が生成されます。
 ```
