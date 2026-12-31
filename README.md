@@ -4,8 +4,8 @@
 - QVTの処理系の一つEclipse QVToをGUIではなくコマンドラインで実行できます。
 ## ビルド手順
 - 必要なjarファイルを入手・格納します。
-  - ```qvtcli/builds.txt```にあるjarファイルを入手して```qvtcli/builds```に格納します。
-  - ```qvtcli/plugins.txt```にあるjarファイルを入手して```qvtcli/plugins```に格納します。なお、builds.txtにあるjarファイルはすべてplugins.txtに含まれています。
+  - ```qvtcli/builds.txt```にあるjarファイル(バージョンは執筆時点)を入手して```qvtcli/builds```に格納します。
+  - ```qvtcli/plugins.txt```にあるjarファイル(バージョンは執筆時点)を入手して```qvtcli/plugins```に格納します。なお、builds.txtにあるjarファイルはすべてplugins.txtに含まれています。
 - 大半のjarファイルは[Eclipse Modeling Tools](https://www.eclipse.org/downloads/packages/release/2026-12/r/eclipse-modeling-tools)に同梱されています。
   - emfjson-jacksonはMaven Central Repositoryから入手できます。
   - [Papyrus](https://eclipse.dev/papyrus/index.html) [SysML1.6(Systems Modeling Language)](https://www.omg.org/spec/SysML/1.6)はEclipse Marketplaceから入手できます。
